@@ -55,7 +55,7 @@ This is the list of the iMPACT-start Notebooks and links to run them online.
 	
 Uses USDA’s Nomograph method.
 
-[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/6.Soil_erdodibility.ipynb)  
+[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/6.Soil_erodibility.ipynb)
 
 ---
 
@@ -74,6 +74,16 @@ Uses USDA’s Nomograph method.
 
 ---
 
+**9. Soil erosion modelling with RUSLE**
+
+Where would you protect the soil first if you could improve cover on only 20% of an olive orchard? Combine the five RUSLE factors, click on the map to compare two cells and test whether targeting the highest losses beats choosing locations at random.
+
+[**Run on Binder**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/9.Soil_erosion_modelling_RUSLE.ipynb) · [View on GitHub](https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/9.Soil_erosion_modelling_RUSLE.ipynb)
+
+Continue with [iMPACT-Test](./iMPACT-Test.html) to see how uncertainty in the five factors affects your predictions.
+
+---
+
 *This website is under development and we will be gradually adding new Notebooks.*
 
-If you find errors/bugs or you would like to contribute, please [contact](./contact.md/) us.
+If you find errors/bugs or you would like to contribute, please [contact](./contact.html) us.

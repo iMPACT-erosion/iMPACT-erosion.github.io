@@ -23,14 +23,28 @@ This is the list of the iMPACT-Test Notebooks, along with links to run them onli
 
 ---
 
-**3. Calibration:** This notebook explains how to calibrate a soil erosion model using observed and interpolated spatial data, adjusting parameters to minimize error. The objective is to evaluate and improve the model performance in simulating observed past changes and their corresponding measured/estimated impacts.
+### Uncertainty and sensitivity
+
+These exercises use the maps from [iMPACT-Start 9](./iMPACT-Start.html) and run independently with the supplied data. The numbers match the files in the repository.
+
+**7. Monte Carlo simulations**
+
+How likely is the average soil loss to exceed a threshold you choose? Check a simple case by hand, then vary all five RUSLE factors. Compare the distribution of catchment averages with a map of the probability of exceeding the threshold at each location.
+
+[**Run on Binder**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Test/7.Monte_Carlo_simulations.ipynb) · [View on GitHub](https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Test/7.Monte_Carlo_simulations.ipynb)
 
 ---
 
-**4. Sensitivity analysis:** To test plausibility of the model behaviour, this Notebook use Global Sensitivity Analysis (GSA). GSA can identify the climate variables, parameters and soil erosion processes, that most influence model results and whether these results are consistent with our expectations and empirical evidence. 
+**8. Global sensitivity analysis**
+
+With one more day in the field, what would you measure first? Use the PAWN method in SAFE Toolbox to rank the five factors. Narrow the range of the cover factor, repeat the analysis and check whether your priorities change.
+
+[**Run on Binder**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Test/8.Global_sensitivity_analysis.ipynb) · [View on GitHub](https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Test/8.Global_sensitivity_analysis.ipynb)
 
 ---
+
+*In development · Model calibration with field observations.*
 
 *This website is under development and we will be gradually adding new Notebooks.*
 
-If you find errors/bugs or you would like to contribute, please [contact](./contact.md/) us.
+If you find errors/bugs or you would like to contribute, please [contact](./contact.html) us.

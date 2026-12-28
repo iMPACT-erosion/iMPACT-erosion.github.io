@@ -16,7 +16,7 @@ We include clickable buttons to run the Notebooks instantly in your web browser 
 <figcaption align = "center"> Figure 1. Filling of rainfall data gaps </figcaption>
 
 
-The iMPACT-Start is a set of Notebooks explaining and implementing the starting soil erosion modelling tasks: fill climate data gaps, fill sinks of the digital elevation model (DEM), calculate the flow accumulation of the surface water flow, catchment delineation to define the area of study and soil erosion modelling at the catchment scale
+From rainfall records and terrain maps to a soil loss estimate, follow the nine steps of iMPACT-Start. In the **interactive RUSLE notebook**, compare two locations in an olive orchard and decide where to improve ground cover.
 
 You can run them online here: [iMPACT-Start](https://impact-erosion.github.io/iMPACT-Start.html)
 
@@ -28,7 +28,7 @@ You can download them from the iMPACT-erosion Github repository: [iMPACT-Start G
 <figcaption align = "center"> Figure 2. Spatial interpolation of discrete point measurements of soil loss rates </figcaption>
 
 
-The iMPACT-test is a set of Notebooks explaining and implementing the necessary tasks to calibrate and evaluate a soil erosion model: optimal soil sampling, spatial interpolation of sampled data, automatic and manual model calibration, sensitivity and uncertainty analysis.
+Design a sampling plan and interpolate field measurements. Then use **Monte Carlo simulations** to quantify uncertainty and **global sensitivity analysis** with SAFE Toolbox to find out which inputs matter most.
 
 You can run them online here: [iMPACT-Test](https://impact-erosion.github.io/iMPACT-Test.html)
 
