@@ -1,89 +1,112 @@
 ---
+layout: page
 title: iMPACT-Start
 nav: true
 ---
-
-<img src="images/iMPACT-Start_logo.png" alt="iMPACT-Start logo" style="width:60%;" >
-
-The **iMPACT-Start** is a set of Notebooks explaining and implementing the starting soil erosion modelling tasks:
-
-This is the list of the iMPACT-start Notebooks and links to run them online.
-
----
-
-**1. Fill climate data gaps using probability distributions:** Teaches how to fix missing weather records (like rainfall or temperature) using statistics. If a weather station has gaps in its data, this Notebook shows how to estimate those missing days/months by analyzing patterns from existing data.
-
-[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/1.Fill_climate_data_gaps.ipynb)
-
----
-
-**2. Fill sinks of the digital elevation model (DEM):** Fixes "holes" in digital elevation maps that disrupt water flow simulations. These holes (sinks) might be real (like volcanic craters) or errors in the map.
-
-[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/2.Fill_sinks.ipynb)
-
----
-
-**3. Flow accumulation of the surface water flow:** Flow accumulation is a critical step in hydrological modeling and analysis. It indicates how water flows across the terrain, accumulating from higher elevations down to lower elevations. This Notebook includes:
-- Determination of slope gradients and flow directions
-- Shows how water moves downhill across a landscape using two methods:
-	- D8: Simple "water flows to one neighboring cell"
-	- Dinf: Realistic "water splits between multiple cells"
-
-[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/3.Flow_accumulation.ipynb)
-
----
-
-**4. Catchment delineation:** Helps users define the area that drains to a specific point, i.e. a catchment or watershed. You pick a point and the Notebook automatically draws the surrounding hills/mountains that feed water to it. This Notebook includes:
-	- Definition of the catchment outlet and boundaries. 
-	- Determination of flow direction and flow accumulation maps and flow routing of the delineated catchment.
-	
-[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/4.Catchment_delineation.ipynb)
-
----
-
-**5. Rainfall erosivity (R-factor):**  Measures how much heavy rain contributes to soil loss. Uses rainfall data to calculate the "R-factor" – a number representing rain’s ability to erode the soil.
-
-[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/5.Rainfall_erosivity.ipynb)  
-
----
-
-**6. Soil erodibility (K-factor):**  Determines how easily soil washes away based on:
-
-- Texture (% sand/silt/clay)
-- Organic matter
-- Permeability
-	
-Uses USDA’s Nomograph method.
-
-[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/6.Soil_erodibility.ipynb)
-
----
-
-**7. Topographic factor (LS-factor):** Calculates how terrain steepness and upslope length increase erosion. Uses elevation maps to identify areas where water gains speed and volume as it flows and concentrates downhill.
-
-[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/7.Topographic_factor.ipynb)  
-
----
-
-**8. Land cover management factors (C & P factors):** Quantifies how land use affects erosion:
-
-- ***C-factor***: Vegetation cover (forests protect soil better than bare fields)
-- ***P-factor***: Farming practices (contour plowing reduces erosion vs. up/downhill rows)
-
-[**Click here to run the Notebook online**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/8.Land_Cover_and_Practices_factors.ipynb)
-
----
-
-**9. Soil erosion modelling with RUSLE**
-
-Where would you protect the soil first if you could improve cover on only 20% of an olive orchard? Combine the five RUSLE factors, click on the map to compare two cells and test whether targeting the highest losses beats choosing locations at random.
-
-[**Run on Binder**](https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/9.Soil_erosion_modelling_RUSLE.ipynb) · [View on GitHub](https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/9.Soil_erosion_modelling_RUSLE.ipynb)
-
-Continue with [iMPACT-Test](./iMPACT-Test.html) to see how uncertainty in the five factors affects your predictions.
-
----
-
-*This website is under development and we will be gradually adding new Notebooks.*
-
-If you find errors/bugs or you would like to contribute, please [contact](./contact.html) us.
+<link rel="stylesheet" href="./assets/lessons.css">
+<div class="impact">
+<img class="brand section" src="./images/iMPACT-Start_logo.png" alt="iMPACT-Start">
+<p class="intro">Where would you protect an olive orchard first? Follow rain across a landscape, estimate how much soil moves and test a conservation plan in Montefrío or Santa Cruz.</p>
+<div class="guide"><p><strong>Try the whole model first.</strong> Open <a href="#lesson-10">the RUSLE challenge</a> with the supplied inputs. To build your own scenario, save results from <a href="#lesson-6">lessons 6–9</a> and select them in lesson 10.</p>
+<p><strong>Start with the terrain.</strong> Follow <a href="#lesson-2">lessons 2–4</a> to fill depressions, route runoff and delineate a catchment. Then compare water erosion with <a href="#lesson-5">soil moved by tillage</a>.</p></div>
+<h2 id="lessons">Choose a notebook</h2>
+<nav class="toc" aria-label="Notebook list">
+<a href="#lesson-1"><span class="num">01</span>Fill climate data gaps</a>
+<a href="#lesson-2"><span class="num">02</span>Fill sinks in a digital elevation model</a>
+<a href="#lesson-3"><span class="num">03</span>Flow accumulation</a>
+<a href="#lesson-4"><span class="num">04</span>Catchment delineation</a>
+<a href="#lesson-5"><span class="num">05</span>Tillage erosion</a>
+<a href="#lesson-6"><span class="num">06</span>Rainfall erosivity · R</a>
+<a href="#lesson-7"><span class="num">07</span>Soil erodibility · K</a>
+<a href="#lesson-8"><span class="num">08</span>Topographic factor · LS</a>
+<a href="#lesson-9"><span class="num">09</span>Land cover and support practices · C and P</a>
+<a href="#lesson-10"><span class="num">10</span>Soil erosion modelling with RUSLE</a>
+</nav>
+<p>Open a diagram for a preview. In Jupyter, run the cells in order, change one setting and use the self-check to test your reasoning. Save buttons create new folders under <code>results</code>. To reuse files, stay in the same session or <a href="./Install.html">work locally</a>.</p>
+<h2>Weather and drainage</h2>
+<article class="lesson" id="lesson-1">
+<h3><span class="num">01</span>Fill climate data gaps</h3>
+<p class="prompt">Was the gauge silent or was the day dry?</p>
+<p>Fit monthly temperature and wet-day rainfall distributions to the Montefrío records. Change the random seed, hide known observations and check how well you recover them.</p>
+<details open><summary>Preview the diagram</summary><a href="./images/lessons/Weather_gaps.png"><img class="preview" width="1150" height="437" loading="lazy" src="./images/lessons/Weather_gaps.png" alt="Shaded gaps and measured values in the Montefrío teaching record"></a></details>
+<p>Save a daily series with flags for generated values. Use it in <a href="./iMPACT-Start.html#lesson-6">Start 6</a> or <a href="./iMPACT-Test.html#lesson-5">Test 5</a>.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/1.Fill_climate_data_gaps.ipynb" aria-label="Run Start 1 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/1.Fill_climate_data_gaps.ipynb" aria-label="View Start 1 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<article class="lesson" id="lesson-2">
+<h3><span class="num">02</span>Fill sinks in a digital elevation model</h3>
+<p class="prompt">How much water could a hollow hold before it spills?</p>
+<p>Change the floor of a nine-cell depression, then inspect the elevation corrections across an orchard. Estimate the fill volume and decide which depressions merit a field check.</p>
+<details><summary>Preview the diagram</summary><a href="./images/lessons/Sinks_overview.png"><img class="preview" width="1150" height="448" loading="lazy" src="./images/lessons/Sinks_overview.png" alt="Montefrío elevation survey and the depth added in depressions"></a></details>
+<p>Save the filled terrain and depth of fill. Open the terrain in <a href="./iMPACT-Start.html#lesson-3">Start 3</a> or <a href="./iMPACT-Start.html#lesson-4">Start 4</a>.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/2.Fill_sinks.ipynb" aria-label="Run Start 2 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/2.Fill_sinks.ipynb" aria-label="View Start 2 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<article class="lesson" id="lesson-3">
+<h3><span class="num">03</span>Flow accumulation</h3>
+<p class="prompt">Where does runoff concentrate when it can take more than one path?</p>
+<p>Compare D8 routing with a multiple-flow method. Follow one cell, check the area reaching the outlets and move the threshold that defines a potential channel.</p>
+<details><summary>Preview the diagram</summary><a href="./images/lessons/Flow_overview.png"><img class="preview" width="1150" height="448" loading="lazy" src="./images/lessons/Flow_overview.png" alt="D8 and multiple-flow contributing cell counts for Montefrío on logarithmic scales"></a></details>
+<p>Export both routing tables, slope, direction, accumulation grids and channel masks. <a href="./iMPACT-Start.html#lesson-4">Start 4</a> can reuse the terrain.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/3.Flow_accumulation.ipynb" aria-label="Run Start 3 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/3.Flow_accumulation.ipynb" aria-label="View Start 3 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<article class="lesson" id="lesson-4">
+<h3><span class="num">04</span>Catchment delineation</h3>
+<p class="prompt">How far does the drainage boundary move when you move the outlet?</p>
+<p>Choose an outlet on the map by its accumulation rank. Trace its upstream neighbours, check the area against the D8 count and compare two channel networks.</p>
+<details><summary>Preview the diagram</summary><a href="./images/lessons/Basin_overview.png"><img class="preview" width="1150" height="448" loading="lazy" src="./images/lessons/Basin_overview.png" alt="D8 pathways and contributing terrain for the outlet marked in red"></a></details>
+<p>Export the catchment, masks and routing tables. Later lessons keep the supplied boundaries so that field locations and maps stay aligned.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/4.Catchment_delineation.ipynb" aria-label="Run Start 4 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/4.Catchment_delineation.ipynb" aria-label="View Start 4 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<h2>Soil movement by tillage</h2>
+<article class="lesson" id="lesson-5">
+<h3><span class="num">05</span>Tillage erosion</h3>
+<p class="prompt">Can a ridge lose soil while the field loses none overall?</p>
+<p>Move a transect across the map. Compare erosion on convex slopes with deposition in hollows. Change the depth, direction and number of passes to halve soil removal while retaining at least one pass.</p>
+<details><summary>Preview the diagram</summary><a href="./images/lessons/Tillage_overview.png"><img class="preview" width="1595" height="464" loading="lazy" src="./images/lessons/Tillage_overview.png" alt="A convex shoulder loses soil while a concave footslope gains soil on a simulated hillslope"></a></details>
+<p>Check the mass balance and export signed maps. Keep this redistribution separate from the water erosion estimated in <a href="./iMPACT-Start.html#lesson-10">Start 10</a>.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/5.Tillage_erosion.ipynb" aria-label="Run Start 5 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/5.Tillage_erosion.ipynb" aria-label="View Start 5 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<h2>Build the RUSLE factors</h2>
+<article class="lesson" id="lesson-6">
+<h3><span class="num">06</span>Rainfall erosivity · R</h3>
+<p class="prompt">Do two storms that deliver 24 mm have the same erosive power?</p>
+<p>Move the rainfall peak, calculate the wettest half-hour intensity and explore individual storms. Check annual coverage and compare event erosivity with the Modified Fournier Index.</p>
+<details><summary>Preview the diagram</summary><a href="./images/lessons/Rainfall_erosivity.png"><img class="preview" width="1300" height="429" loading="lazy" src="./images/lessons/Rainfall_erosivity.png" alt="Two storms deliver 24 mm in two hours. The one with a short burst has much higher erosivity."></a></details>
+<p><a href="./iMPACT-Start.html#lesson-10">Start 10</a> can average complete, usable years from the annual CSV. The monthly proxy is a separate exercise.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/6.Rainfall_erosivity.ipynb" aria-label="Run Start 6 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/6.Rainfall_erosivity.ipynb" aria-label="View Start 6 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<article class="lesson" id="lesson-7">
+<h3><span class="num">07</span>Soil erodibility · K</h3>
+<p class="prompt">Which soil is more likely to erode under the same storm?</p>
+<p>Change texture, organic matter, structure and permeability. Select two field samples and compare the terms that explain their K values. Identify missing measurements before mapping.</p>
+<details><summary>Preview the diagram</summary><a href="./images/lessons/K_overview.png"><img class="preview" width="1320" height="396" loading="lazy" src="./images/lessons/K_overview.png" alt="Replacing 30 percentage points of sand with silt increases K from 0.0200 to 0.0429 and modelled loss from 4.20 to 9.01 tonnes per hectare per year."></a></details>
+<p>Export a workbook of usable samples. Compare interpolation methods in <a href="./iMPACT-Test.html#lesson-2">Test 2</a> or use inverse distance weighting in <a href="./iMPACT-Start.html#lesson-10">Start 10</a>.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/7.Soil_erodibility.ipynb" aria-label="Run Start 7 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/7.Soil_erodibility.ipynb" aria-label="View Start 7 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<article class="lesson" id="lesson-8">
+<h3><span class="num">08</span>Topographic factor · LS</h3>
+<p class="prompt">Can a gentle slope lose more soil than a steep one?</p>
+<p>Change plot length and steepness, then select two cells to compare slope, contributing area, L and S. Switch routing methods while keeping the channel mask fixed.</p>
+<details><summary>Preview the diagram</summary><a href="./images/lessons/Topography_overview.png"><img class="preview" width="1265" height="408" loading="lazy" src="./images/lessons/Topography_overview.png" alt="Montefrío hillslopes. Dinf length factor, slope steepness and their product, each with its own colour scale."></a></details>
+<p>Save the L, S and LS grids. Select the same LS run in <a href="./iMPACT-Start.html#lesson-9">Start 9</a> and <a href="./iMPACT-Start.html#lesson-10">Start 10</a>.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/8.Topographic_factor.ipynb" aria-label="Run Start 8 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/8.Topographic_factor.ipynb" aria-label="View Start 8 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<article class="lesson" id="lesson-9">
+<h3><span class="num">09</span>Land cover and support practices · C and P</h3>
+<p class="prompt">When would you protect the orchard if you had only four months of extra cover?</p>
+<p>Use the Montefrío teaching record to weight monthly cover by rainfall erosivity. Compare cover alone, a support practice alone and both together. Map the soil loss each plan could avoid.</p>
+<details><summary>Preview the diagram</summary><a href="./images/lessons/Management_overview.png"><img class="preview" width="1375" height="475" loading="lazy" src="./images/lessons/Management_overview.png" alt="Four months of cover coincide with 5.8 percent of erosivity from May to August and 48.4 percent from November to February in the Montefrío example."></a></details>
+<p>Save a calendar, summary and maps. Reuse C and P in <a href="./iMPACT-Start.html#lesson-10">Start 10</a> with the same R, K and LS to reproduce the managed scenario.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/9.Land_Cover_and_Practices_factors.ipynb" aria-label="Run Start 9 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/9.Land_Cover_and_Practices_factors.ipynb" aria-label="View Start 9 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<h2>Make a conservation decision</h2>
+<article class="lesson" id="lesson-10">
+<h3><span class="num">10</span>Soil erosion modelling with RUSLE</h3>
+<p class="prompt">Can you reduce loss by 20% while treating only 20% of the orchard?</p>
+<p>Combine R, K, LS, C and P. Check one cell by hand and compare scenarios over their common area. Try random placement, highest K, highest LS or highest predicted loss first.</p>
+<details open><summary>Preview the diagram</summary><a href="./images/lessons/RUSLE_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/RUSLE_overview.png" alt="Montefrío example showing soil erodibility, topography and annual sheet and rill erosion estimated with RUSLE"></a></details>
+<p>Export your input maps, treatment area and avoided loss. Explore how the decision changes under uncertainty in <a href="./iMPACT-Test.html#lesson-7">Test 7</a>.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/10.Soil_erosion_modelling_RUSLE.ipynb" aria-label="Run Start 10 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Start/10.Soil_erosion_modelling_RUSLE.ipynb" aria-label="View Start 10 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
+</article>
+<p class="guide">Next, <a href="./iMPACT-Test.html">test the reliability of your estimates</a> with field observations, simulations and validation.</p>
+<p><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/tree/main/iMPACT-Start">Browse iMPACT-Start on GitHub</a> · <a href="./contact.html">Report a problem</a></p>
+</div>

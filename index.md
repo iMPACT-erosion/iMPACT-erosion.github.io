@@ -1,65 +1,30 @@
 ---
+layout: default
 nav: false
 ---
+<link rel="stylesheet" href="./assets/lessons.css">
+<div class="impact">
+<img class="brand" src="./images/iMPACT_logo_2.png" alt="iMPACT-erosion">
+<p class="kicker">21 interactive notebooks · 2 olive orchards and a synthetic valley</p>
+<h1>Where would you protect the soil first?</h1>
+<p class="intro">You can improve ground cover on one fifth of an orchard. Can you cut soil loss by 20%? Explore rainfall, soil and terrain in Montefrío and Santa Cruz, then test your decision against uncertainty.</p>
+<a href="./images/lessons/RUSLE_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/RUSLE_overview.png" alt="Montefrío example showing how soil erodibility and topography shape the predicted soil loss map."></a>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Start/10.Soil_erosion_modelling_RUSLE.ipynb">Try the RUSLE challenge</a><a href="./iMPACT-Start.html#lesson-10">See how it works</a></div>
+<div class="paths">
+<section><p class="kicker">10 notebooks</p><h2 style="margin-top:0">iMPACT-Start</h2><p>Trace surface runoff, compare tillage and water erosion, and build a soil loss map. Choose when and where to maintain cover.</p><a href="./iMPACT-Start.html">Build a model →</a></section>
+<section><p class="kicker">10 notebooks</p><h2 style="margin-top:0">iMPACT-Test</h2><p>Design a sampling plan, compare predictions with observations and identify the inputs that matter most. Calibrate the model and test it on new sites.</p><a href="./iMPACT-Test.html">Test a prediction →</a></section>
+</div>
+<section class="guide"><p class="kicker">iMPACT-Explore · First notebook available</p><h3>Build your own catchment</h3><p>Move a virtual gauge, follow a tributary and test whether doubling the relief changes drainage area and erosion in the same way.</p><a href="./iMPACT-Explore.html#lesson-1">Explore the synthetic valley →</a> · <a href="./iMPACT-Explore.html#roadmap">See the roadmap</a></section>
+<h2>Choose a question</h2>
+<p><strong>When is cover most useful?</strong> In the Montefrío teaching record, four months from May capture 5.8% of erosivity. Four months from November capture 48.4%. <a href="./iMPACT-Start.html#lesson-9">Try a different calendar</a>.</p>
+<p><strong>Where should you take another sample?</strong> <a href="./iMPACT-Test.html#lesson-2">Compare five interpolation methods</a> and <a href="./iMPACT-Test.html#lesson-3">map the uncertainty</a> when some samples are missing.</p>
+<p><strong>Would the model work in another part of the orchard?</strong> <a href="./iMPACT-Test.html#lesson-9">Calibrate C in the west</a> and <a href="./iMPACT-Test.html#lesson-10">test the predictions in the east</a>.</p>
+<h2>Work through an experiment</h2>
+<p>Choose <strong>Run on Binder</strong> to work in a browser, or <a href="./Install.html">install iMPACT locally</a> to keep your runs. Each notebook combines a diagram, editable Python, interactive experiments and a self-check with feedback. The <a href="https://github.com/iMPACT-erosion/iMPACT-erosion/tree/main/iMPACTools">iMPACTools library</a> handles shared tasks such as reading maps and exporting results.</p>
 
-[<img src="images/iMPACT_logo_2.png" alt="iMPACT logo" style="width:100%;" >](./index.md/)
-
-iMPACT-erosion is a project that aims to **democratise** soil erosion modelling by fostering a more **educational, playful and exploratory** experience. To achieve this goal, the project adopts a **learn-by-doing** approach, allowing users of varying modeling expertise – **from novices to experts** – to get familiar with soil erosion modeling concepts and procedures simply by interacting with modelling tools.
-
-iMPACT-erosion offers a comprehensive set of **interactive Jupyter Notebooks** and **Python functions** that guide users through the entire hydrological + soil erosion modelling process. These resources are organized into three stages: **Start, Test and Explore**
-
-We include clickable buttons to run the Notebooks instantly in your web browser [Binder](https://mybinder.org/), with **no software installation required**. They combine explanations, interactive maps/charts, and editable code cells to let users experiment and explore.
-
-### [**1. iMPACT-Start**](https://impact-erosion.github.io/iMPACT-Start.html)
-
-<img src="images/Fill_rain_data.gif" style="width:80%" align = "center">
-<figcaption align = "center"> Figure 1. Filling of rainfall data gaps </figcaption>
-
-
-From rainfall records and terrain maps to a soil loss estimate, follow the nine steps of iMPACT-Start. In the **interactive RUSLE notebook**, compare two locations in an olive orchard and decide where to improve ground cover.
-
-You can run them online here: [iMPACT-Start](https://impact-erosion.github.io/iMPACT-Start.html)
-
-You can download them from the iMPACT-erosion Github repository: [iMPACT-Start Github](https://github.com/iMPACT-erosion/iMPACT-erosion/tree/main/iMPACT-Start/)
-
-### [**2. iMPACT-Test**](https://impact-erosion.github.io/iMPACT-Test.html)
-
-<img src="images/spatial_interpolation.gif" style="width:70%" align = "center">
-<figcaption align = "center"> Figure 2. Spatial interpolation of discrete point measurements of soil loss rates </figcaption>
-
-
-Design a sampling plan and interpolate field measurements. Then use **Monte Carlo simulations** to quantify uncertainty and **global sensitivity analysis** with SAFE Toolbox to find out which inputs matter most.
-
-You can run them online here: [iMPACT-Test](https://impact-erosion.github.io/iMPACT-Test.html)
-
-You can download them from the iMPACT-erosion Github repository: [iMPACT-Test Github](https://github.com/iMPACT-erosion/iMPACT-erosion/tree/main/iMPACT-Test/)
-
-### [**3. iMPACT-Explore**](https://impact-erosion.github.io/iMPACT-Explore.html)
-
-The iMPACT-explore is a set of Notebooks explaining and implementing the necessary tasks to simulate and explore a soil erosion system under different conditions and scenarios, to evaluate the efficiency of mitigation strategies and identify the most influential factors.
-
-## Install iMPACT-erosion locally
-
-To install iMPACT-erosion on your computer: [Install iMPACT-erosion](./Install.md/)
-
-## Github repository
-
-You can download the Notebooks from the iMPACT-erosion Github repository: 
-
-[iMPACT Github repository](https://github.com/iMPACT-erosion/iMPACT-erosion)
-
-## Citation
-
-
-## Acknowledgements
-This project is funded by the European Research Executive Agency (REA) under the HORIZON-MSCA-2021-PF-01 grant agreement 101062258
-
-## License
-Copyright (C) 2023 Andres Peñuela. iMPACT-erosion is released under the [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
-<img src="images/iMPACT_concept.png" alt="iMPACT concept" style="width:120%;" >
-
-&nbsp;
-<div class="row">
-  <img src="images/UCO_logo.png" alt="UCO logo" style="width:20%;" hspace="20"> <img src="images/Marie_Curie_logo.png" alt="Marie Curie logo" style="width:25%;" hspace="00"> <img src="images/EU_logo.jpg" alt="EU logo" style="width:50%;" hspace="00">
-<div >
+<h2>Project and citation</h2>
+<p><a href="https://github.com/iMPACT-erosion/iMPACT-erosion">GitHub repository</a> · <a href="https://doi.org/10.5281/zenodo.13503877">Cite iMPACT-erosion on Zenodo</a> · <a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/LICENSE">MIT licence</a> · <a href="./contact.html">Contact</a></p>
+<h2>Acknowledgements</h2>
+<p>This project is funded by the European Research Executive Agency (REA) under the HORIZON-MSCA-2021-PF-01 grant agreement 101062258.</p>
+<div class="partners"><img src="./images/UCO_logo.png" width="19%" alt="Universidad de Córdoba"><img src="./images/Marie_Curie_logo.png" width="23%" alt="Marie Skłodowska-Curie Actions"><img src="./images/EU_logo.jpg" width="49%" alt="European Union"></div>
+</div>

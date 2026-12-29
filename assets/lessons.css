@@ -1,0 +1,38 @@
+.impact{--ink:#163e46;--sea:#096557;--line:#cfdfda;--soft:#f1f7f4;color:#273d42;line-height:1.55;overflow-wrap:anywhere}
+.impact *{box-sizing:border-box}
+.impact h2,.impact h3,.impact h4{color:var(--ink);font-weight:650;line-height:1.2;letter-spacing:-.02em}
+.impact h2{font-size:1.68rem;margin:2.1rem 0 .75rem}
+.impact h3{font-size:1.3rem;margin:0 0 .7rem}
+.impact p{margin:0 0 .85rem}
+.impact a,.impact a:visited{color:var(--sea);text-decoration:underline;text-underline-offset:.18em}
+.impact a:hover,.impact summary:hover{color:#8e411b}
+.impact :focus-visible{outline:3px solid #bd5a20;outline-offset:4px}
+.impact .brand{width:100%;max-width:620px;display:block;margin:0 auto 1.4rem}
+.impact .brand.section{width:48%;max-width:330px;margin:0 0 1.1rem}
+.impact .intro{font-size:1.15rem;line-height:1.5;color:var(--ink)}
+.impact .kicker{color:var(--sea);font-size:.77rem;letter-spacing:.1em;font-weight:750;text-transform:uppercase;margin-bottom:.6rem}
+.impact .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.4rem 0}
+.impact .paths section,.impact .guide{padding:1.15rem;background:var(--soft);border-radius:8px}
+.impact .paths section{border-top:4px solid var(--sea);display:flex;flex-direction:column}
+.impact .paths section+section{border-color:#b15c26}
+.impact .paths a{margin-top:auto;font-weight:650}
+.impact .guide{margin:1rem 0 1.5rem}
+.impact .guide p:last-child{margin-bottom:0}
+.impact .toc{display:grid;grid-template-columns:1fr 1fr;gap:.45rem 1rem;margin:1rem 0}
+.impact .toc a{display:flex;gap:.55rem;align-items:baseline;font-size:.95rem}
+.impact .num{font-variant-numeric:tabular-nums;color:#88411f;font-weight:700}
+.impact .lesson{padding:1.55rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem}
+.impact .lesson:target{border-top:3px solid var(--sea)}
+.impact .lesson h3{display:flex;gap:.75rem}
+.impact .prompt{font-size:1.08rem;font-weight:600;color:var(--ink)}
+.impact .actions{display:flex;align-items:center;gap:.6rem 1.15rem;flex-wrap:wrap;margin-top:1rem}
+.impact a.run,.impact a.run:visited{background:var(--sea);color:white;display:inline-block;font-weight:650;padding:.55rem 1rem;border-radius:5px;text-decoration:none}
+.impact a.run:hover{background:#123d43}
+.impact .back{margin-left:auto;font-size:.86rem}
+.impact details{margin:.85rem 0}
+.impact summary{cursor:pointer;color:var(--sea);font-weight:600}
+.impact .preview{width:100%;height:auto;display:block;margin:.9rem 0;border-radius:5px}
+.impact .partners{display:flex;align-items:center;justify-content:space-between;margin-top:1.5rem}
+.impact .partners img{height:auto}
+.impact pre{overflow:auto;white-space:pre}
+@media(max-width:620px){.impact .paths,.impact .toc{grid-template-columns:1fr}.impact .brand.section{width:72%}.impact .back{margin-left:0}.impact h2{font-size:1.45rem}.impact .actions{gap:.7rem}.impact .lesson h3{font-size:1.18rem}}
