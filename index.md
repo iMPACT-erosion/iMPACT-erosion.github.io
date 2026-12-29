@@ -5,7 +5,7 @@ nav: false
 <link rel="stylesheet" href="./assets/lessons.css">
 <div class="impact">
 <img class="brand" src="./images/iMPACT_logo_2.png" alt="iMPACT-erosion">
-<p class="kicker">21 interactive notebooks · 2 olive orchards and a synthetic valley</p>
+<p class="kicker">30 interactive notebooks · 2 olive orchards and a synthetic valley</p>
 <h1>Where would you protect the soil first?</h1>
 <p class="intro">You can improve ground cover on one fifth of an orchard. Can you cut soil loss by 20%? Explore rainfall, soil and terrain in Montefrío and Santa Cruz, then test your decision against uncertainty.</p>
 <a href="./images/lessons/RUSLE_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/RUSLE_overview.png" alt="Montefrío example showing how soil erodibility and topography shape the predicted soil loss map."></a>
@@ -14,7 +14,7 @@ nav: false
 <section><p class="kicker">10 notebooks</p><h2 style="margin-top:0">iMPACT-Start</h2><p>Trace surface runoff, compare tillage and water erosion, and build a soil loss map. Choose when and where to maintain cover.</p><a href="./iMPACT-Start.html">Build a model →</a></section>
 <section><p class="kicker">10 notebooks</p><h2 style="margin-top:0">iMPACT-Test</h2><p>Design a sampling plan, compare predictions with observations and identify the inputs that matter most. Calibrate the model and test it on new sites.</p><a href="./iMPACT-Test.html">Test a prediction →</a></section>
 </div>
-<section class="guide"><p class="kicker">iMPACT-Explore · First notebook available</p><h3>Build your own catchment</h3><p>Move a virtual gauge, follow a tributary and test whether doubling the relief changes drainage area and erosion in the same way.</p><a href="./iMPACT-Explore.html#lesson-1">Explore the synthetic valley →</a> · <a href="./iMPACT-Explore.html#roadmap">See the roadmap</a></section>
+<section class="guide"><p class="kicker">iMPACT-Explore · 10 notebooks</p><h3>Build a catchment and compare scenarios</h3><p>Move a virtual gauge, reshape a storm and see what happens when the most erosive months coincide with bare soil.</p><a href="./iMPACT-Explore.html#lesson-1">Explore the synthetic valley →</a> · <a href="./iMPACT-Explore.html#lesson-2">Check a baseline</a> · <a href="./iMPACT-Explore.html#lesson-3">Reshape a storm</a> · <a href="./iMPACT-Explore.html#lesson-4">Test rainfall corrections</a> · <a href="./iMPACT-Explore.html#lesson-5">Map seasonal soil loss</a> · <a href="./iMPACT-Explore.html#lesson-6">Choose where to improve cover</a> · <a href="./iMPACT-Explore.html#lesson-7">Combine climate and land use</a> · <a href="./iMPACT-Explore.html#lesson-8">Compare mitigation costs</a> · <a href="./iMPACT-Explore.html#lesson-9">Test seasonal sensitivity</a> · <a href="./iMPACT-Explore.html#lesson-10">Decide under uncertainty</a></section>
 <h2>Choose a question</h2>
 <p><strong>When is cover most useful?</strong> In the Montefrío teaching record, four months from May capture 5.8% of erosivity. Four months from November capture 48.4%. <a href="./iMPACT-Start.html#lesson-9">Try a different calendar</a>.</p>
 <p><strong>Where should you take another sample?</strong> <a href="./iMPACT-Test.html#lesson-2">Compare five interpolation methods</a> and <a href="./iMPACT-Test.html#lesson-3">map the uncertainty</a> when some samples are missing.</p>

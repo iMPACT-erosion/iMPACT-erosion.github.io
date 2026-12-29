@@ -6,8 +6,8 @@ nav: true
 <link rel="stylesheet" href="./assets/lessons.css">
 <div class="impact">
 <img class="brand section" src="./images/iMPACT-Explore_logo.png" alt="iMPACT-Explore">
-<p class="kicker">1 notebook available · 9 planned</p>
-<p class="intro">What would happen if the land became steeper, storms intensified or farmers changed their management? Start with a valley you can reshape. The next experiments will take these questions to the olive orchards.</p>
+<p class="kicker">10 notebooks available</p>
+<p class="intro">What would happen if the land became steeper, storms intensified or farmers changed their management? Start with a valley you can reshape. Then bring a reference scenario from the orchard or use your own synthetic terrain.</p>
 <div class="guide"><p><strong>Start here.</strong> The first notebook runs without a field dataset. For background, revisit <a href="./iMPACT-Start.html#lesson-4">catchment delineation</a> and <a href="./iMPACT-Start.html#lesson-8">the topographic factor</a>. For a real orchard, try <a href="./iMPACT-Start.html#lesson-10">the RUSLE challenge</a>.</p></div>
 <article class="lesson" id="lesson-1">
 <p class="kicker">Available now</p>
@@ -19,29 +19,97 @@ nav: true
 <p>Inspect the terrain in 3D and export six GeoTIFFs, the river profile and your settings. The map uses a local grid in metres. It represents a fictional landscape.</p>
 <div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/1.Building_a_synthetic_catchment.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/1.Building_a_synthetic_catchment.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
 </article>
-<h2 id="roadmap">Planned experiments</h2>
-<p>Lessons 2–10 are proposals. Expand a topic to see what you will investigate and which earlier lessons can help.</p>
-<h3>Baseline and climate</h3>
-<details class="guide" id="lesson-2"><summary>02 · A baseline for scenario comparisons</summary>
-<p class="prompt">What should stay fixed when you compare futures?</p><p>Rebuild a reference run for Montefrío or Santa Cruz. Check factor sources, units, spatial coverage and the difference between annual rates and total mass.</p><p>Builds on Start 10 · Test 6.</p></details>
-<details class="guide" id="lesson-3"><summary>03 · Rainfall scenarios and storm intensity</summary>
-<p class="prompt">What if annual rainfall stays the same but storms become more intense?</p><p>Redistribute rainfall within and between storms. Compare event erosivity, annual R and the information lost when only monthly totals remain.</p><p>Builds on Start 6 · Test 5.</p></details>
-<details class="guide" id="lesson-4"><summary>04 · Bias correction of rainfall scenarios</summary>
-<p class="prompt">Does correcting mean rainfall also correct extreme events?</p><p>Fit a correction on a reference period, hold out other years and evaluate wet-day frequency, upper quantiles and erosivity separately.</p><p>Builds on Explore 3 · Test 6.</p></details>
-<details class="guide" id="lesson-5"><summary>05 · Changing climate and soil loss</summary>
-<p class="prompt">Which changes in rainfall matter most for the orchard?</p><p>Apply alternative erosivity scenarios to the same hillslopes. Compare seasonal exposure, annual losses and threshold exceedance across scenarios.</p><p>Builds on Explore 2–4 · Test 7.</p></details>
-<h3>Land use and conservation</h3>
-<details class="guide" id="lesson-6"><summary>06 · Land use and cover transitions</summary>
-<p class="prompt">What happens if ground cover changes in only part of the catchment?</p><p>Assign alternative management calendars to selected areas. Compare the effects of timing, location and extent on the C factor and soil loss.</p><p>Builds on Start 9 · Explore 2.</p></details>
-<details class="guide" id="lesson-7"><summary>07 · Combined climate and land use impacts</summary>
-<p class="prompt">Can better cover offset a shift in rainfall erosivity?</p><p>Cross climate and management scenarios. Separate their individual and combined effects on a common footprint and locate new hotspots.</p><p>Builds on Explore 5 and 6.</p></details>
-<details class="guide" id="lesson-8"><summary>08 · Comparing mitigation strategies</summary>
-<p class="prompt">How much soil could you protect with a fixed budget?</p><p>Compare cover, support practices and targeted interventions. Track avoided loss, treated area and cost under explicit assumptions.</p><p>Builds on Start 10 · Explore 7.</p></details>
-<h3>Sensitivity and decisions</h3>
-<details class="guide" id="lesson-9"><summary>09 · Sensitivity across seasons and scenarios</summary>
-<p class="prompt">Does the most influential factor change through time?</p><p>Extend the PAWN analysis in SAFE Toolbox across seasons and management scenarios. Check whether rankings survive changes in sample size and input ranges.</p><p>Builds on Test 8 · Explore 7.</p></details>
-<details class="guide" id="lesson-10"><summary>10 · Robust decisions under uncertainty</summary>
-<p class="prompt">Which intervention would you choose before knowing the future?</p><p>Compare strategies across plausible futures. Examine target attainment, worst outcomes and regret, then defend a recommendation and identify a monitoring priority.</p><p>Builds on Test 10 · Explore 8 and 9.</p></details>
-<p>Ready to investigate uncertainty now? Try <a href="./iMPACT-Test.html#lesson-8">global sensitivity analysis</a> or <a href="./iMPACT-Test.html#lesson-10">validation and predictive uncertainty</a>.</p>
+<article class="lesson" id="lesson-2">
+<p class="kicker">Available now</p>
+<h2>02 · A baseline for scenario comparisons</h2>
+<p class="prompt">Has erosion fallen, or has the map changed?</p>
+<p>Choose Montefrío, Santa Cruz, a saved <a href="./iMPACT-Start.html#lesson-10">Start 10</a> baseline or the synthetic catchment from <a href="#lesson-1">Explore 1</a>. Rebuild annual loss and check the factor sources, units and modelled area.</p>
+<a href="./images/lessons/Baseline_overview.png"><img class="preview" src="./images/lessons/Baseline_overview.png" alt="The Montefrío total appears to fall when the highest-loss cells disappear. The two totals on the shared area are identical."></a>
+<p><strong>Try it.</strong> Hide the highest-loss cells without changing the model. Compare annual tonnes on the same land. Then raise rainfall erosivity by 25% and find the change in cover needed to offset it.</p>
+<p>Save the original K and LS grids, baseline, scenario, signed change, shared footprint and comparison tables for future experiments.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/2.A_baseline_for_scenario_comparisons.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/2.A_baseline_for_scenario_comparisons.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
+</article>
+<article class="lesson" id="lesson-3">
+<p class="kicker">Available now</p>
+<h2>03 · Rainfall scenarios and storm intensity</h2>
+<p class="prompt">Can erosivity rise by 25% while every monthly rainfall total stays the same?</p>
+<p>Reshape storms in the Montefrío teaching record from <a href="./iMPACT-Start.html#lesson-6">Start 6</a>. Move rain into the peak half hour or transfer it from smaller storms to the deepest storm each month.</p>
+<a href="./images/lessons/Rainfall_scenarios.png"><img class="preview" src="./images/lessons/Rainfall_scenarios.png" alt="The same 11.3 mm of rain produces an EI30 of 32.5 or 40.4 depending on its distribution within the storm."></a>
+<p><strong>Try it.</strong> Find a storm that crosses the erosivity threshold. Check all 60 monthly totals, compare the Modified Fournier Index with annual R and apply the change to your <a href="#lesson-2">Explore 2 baseline</a>.</p>
+<p>Save paired ten-minute series, storm diagnostics, monthly and annual results and scenario settings.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/3.Rainfall_scenarios_and_storm_intensity.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/3.Rainfall_scenarios_and_storm_intensity.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
+</article>
+<article class="lesson" id="lesson-4">
+<p class="kicker">Available now</p>
+<h2>04 · Bias correction of rainfall scenarios</h2>
+<p class="prompt">Can a rainfall model get daily totals right and still miss erosive storms?</p>
+<p>Bring your <a href="#lesson-3">Explore 3 scenario</a> or rebuild the example. Introduce two simulated errors, then fit mean scaling and empirical quantile mapping with Montefrío rainfall from 2020–22.</p>
+<a href="./images/lessons/Bias_correction.png"><img class="preview" src="./images/lessons/Bias_correction.png" alt="Both corrections recover mean daily rainfall during training while annual erosivity remains too low."></a>
+<p><strong>Try it.</strong> Spread a short burst over an hour. Test both corrections on 2023–24, inspect individual days and measure how much the estimated change in erosivity shifts.</p>
+<p>Save the mapping, paired ten-minute series, validation scores and annual erosivity for the soil loss experiment.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/4.Bias_correction_of_rainfall_scenarios.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/4.Bias_correction_of_rainfall_scenarios.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
+</article>
+<article class="lesson" id="lesson-5">
+<p class="kicker">Available now</p>
+<h2>05 · Changing climate and soil loss</h2>
+<p class="prompt">Can an orchard lose more soil when annual rainfall erosivity stays the same?</p>
+<p>Combine the <a href="#lesson-2">Montefrío baseline</a> with <a href="#lesson-4">paired rainfall series</a> and a <a href="./iMPACT-Start.html#lesson-9">cover calendar</a>. Use the supplied examples or your own saved runs.</p>
+<a href="./images/lessons/Climate_loss.png"><img class="preview" src="./images/lessons/Climate_loss.png" alt="Moving scenario erosivity two months later increases exposure to winter cover. Estimated gross loss falls from 1394.6 to 1280.6 tonnes per year."></a>
+<p><strong>Try it.</strong> Shift the erosive season by two months, then three. Compare the hectares above a chosen loss threshold and inspect individual hillslope cells.</p>
+<p>Save the paired maps, changes, threshold crossings and monthly contributions. Compare the effects of both daily rainfall corrections.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/5.Changing_climate_and_soil_loss.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/5.Changing_climate_and_soil_loss.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
+</article>
+<article class="lesson" id="lesson-6">
+<p class="kicker">Available now</p>
+<h2>06 · Land use and cover transitions</h2>
+<p class="prompt">Can you cut gross soil loss by 20% if you can improve cover on only one fifth of the orchard for four months?</p>
+<p>Use the supplied Montefrío example or bring a <a href="#lesson-5">seasonal calendar</a> or <a href="#lesson-2">baseline</a>. Compare a local patch with the highest-loss and lowest-loss cells under the same historical rainfall.</p>
+<a href="./images/lessons/Land_transitions.png"><img class="preview" src="./images/lessons/Land_transitions.png" alt="The same 3.87 hectares of treatment reduce loss by 19% on the highest-loss cells, 1.6% on the lowest and 6.9% in a central patch."></a>
+<p><strong>Try it.</strong> Move the patch, change its size and find the minimum extra cover for each four-month window. Then replace part of the orchard with pasture, annual crops or bare fallow.</p>
+<p>Save your selection, C map, monthly ratios and soil loss maps for the combined climate and land use experiment.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/6.Land_use_and_cover_transitions.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/6.Land_use_and_cover_transitions.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
+</article>
+<article class="lesson" id="lesson-7">
+<p class="kicker">Available now</p>
+<h2>07 · Combined climate and land use impacts</h2>
+<p class="prompt">Can better cover prevent an increase in soil loss as storms change?</p>
+<p>Bring a <a href="#lesson-6">land use transition</a>, a <a href="#lesson-5">climate scenario</a> or use the supplied Montefrío example. Compare four cases on the same hillslopes.</p>
+<a href="./images/lessons/Combined_impacts.png"><img class="preview" src="./images/lessons/Combined_impacts.png" alt="Cover on 3.87 hectares lowers gross loss from 1897 to 1528 tonnes per year under the trial climate. The baseline is 1395."></a>
+<p><strong>Try it.</strong> Shift the erosive months and find the climate setting where your plan just meets the baseline. Map new hotspots even when total loss falls.</p>
+<p>Save the four maps, the interaction between climate and land use, and the monthly contributions for the mitigation comparison.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/7.Combined_climate_and_land_use_impacts.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/7.Combined_climate_and_land_use_impacts.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
+</article>
+<article class="lesson" id="lesson-8">
+<p class="kicker">Available now</p>
+<h2>08 · Comparing mitigation strategies</h2>
+<p class="prompt">How much soil loss can you prevent with €1,200 per year?</p>
+<p>Use the climate-only map from <a href="#lesson-7">Explore 7</a> or rebuild the supplied example. Compare seasonal cover, contour strips and both measures together under the same annual budget.</p>
+<a href="./images/lessons/Mitigation_strategies.png"><img class="preview" src="./images/lessons/Mitigation_strategies.png" alt="At the illustrative budget of 1200 euros per year the strips cover three hectares. Their avoided loss is close to the combined package."></a>
+<p><strong>Try it.</strong> Move from the highest-loss cells to a central patch. Change the annual price of strips and check when your preferred strategy changes.</p>
+<p>Find the minimum cost of restoring historical loss. Save the treatment masks, avoided-loss maps and annual costs for the uncertainty exercise.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/8.Comparing_mitigation_strategies.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/8.Comparing_mitigation_strategies.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
+</article>
+<article class="lesson" id="lesson-9">
+<p class="kicker">Available now</p>
+<h2>09 · Sensitivity across seasons and scenarios</h2>
+<p class="prompt">Which measurement would help you estimate seasonal soil loss? Would you choose the same one to assess a mitigation plan?</p>
+<p>Reuse <a href="#lesson-8">your treatment areas</a>, <a href="#lesson-7">trial climate</a> or the supplied example. Apply the SAFE Toolbox PAWN method from <a href="./iMPACT-Test.html#lesson-8">Test 8</a> to four plans and four seasons.</p>
+<a href="./images/lessons/Seasonal_sensitivity.png"><img class="preview" src="./images/lessons/Seasonal_sensitivity.png" alt="Seasonal erosivity leads each season, while soil erodibility leads the annual PAWN comparison in this example."></a>
+<p><strong>Try it.</strong> Narrow the range of K, vary the effectiveness of cover and strips and compare the rankings with a dummy input. Check three sample sizes and three seeds.</p>
+<p>Save paired simulations, sensitivity scores and stability checks for the final decision exercise.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/9.Sensitivity_across_seasons_and_scenarios.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/9.Sensitivity_across_seasons_and_scenarios.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
+</article>
+<article class="lesson" id="lesson-10">
+<p class="kicker">Available now</p>
+<h2>10 · Robust decisions under uncertainty</h2>
+<p class="prompt">Which plan would you choose before knowing the weather or how well protection will work?</p>
+<p>Bring the costs from <a href="#lesson-8">Explore 8</a> and paired simulations from <a href="#lesson-9">Explore 9</a>, or start with the supplied Montefrío example. Compare target attainment, mean loss, worst loss and maximum regret.</p>
+<a href="./images/lessons/Robust_decisions.png"><img class="preview" src="./images/lessons/Robust_decisions.png" alt="The combined plan achieves a 20 percent reduction in 69.9 percent of the example draws and has the lowest maximum regret."></a>
+<p><strong>Try it.</strong> Raise the price of contour strips and focus on high-loss futures. Which alternatives remain affordable? Find the measurement that could change your recommendation.</p>
+<p>Write your advice to the grower and save it alongside the costs, decisions and paired results.</p>
+<div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Explore/10.Robust_decisions_under_uncertainty.ipynb">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Explore/10.Robust_decisions_under_uncertainty.ipynb">View on GitHub</a><a href="./Install.html">Run locally</a></div>
+</article>
+<h2 id="roadmap">Explore the full sequence</h2>
+<p>Start with <a href="#lesson-1">a synthetic catchment</a>, test <a href="#lesson-5">seasonal exposure</a> and compare <a href="#lesson-8">mitigation strategies</a> before defending a decision.</p>
 <p><a href="./contact.html">Suggest a scenario or report a problem</a></p>
 </div>
