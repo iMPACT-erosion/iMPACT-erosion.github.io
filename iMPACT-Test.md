@@ -6,9 +6,11 @@ nav: true
 <link rel="stylesheet" href="./assets/lessons.css">
 <div class="impact">
 <img class="brand section" src="./images/iMPACT-Test_logo.png" alt="iMPACT-Test">
+<p class="kicker">10 interactive notebooks</p>
 <p class="intro">Would you trust your erosion map on the other side of the orchard? Choose sampling locations, check predictions against observations and investigate the uncertainty behind a management decision.</p>
 <div class="guide"><p><strong>Planning fieldwork?</strong> Start with <a href="#lesson-1">sampling and interpolation</a>. For an existing map, begin with <a href="#lesson-4">observed soil redistribution</a>.</p>
-<p><strong>Testing a model?</strong> Explore <a href="#lesson-7">uncertainty and sensitivity</a> or pair <a href="#lesson-9">calibration</a> with <a href="#lesson-10">validation</a>. You can use the supplied examples without completing <a href="./iMPACT-Start.html#lesson-10">Start 10</a>.</p></div>
+<p><strong>Testing a model?</strong> Explore <a href="#lesson-7">uncertainty and sensitivity</a> or pair <a href="#lesson-9">calibration</a> with <a href="#lesson-10">validation</a>. You can use the supplied examples without completing <a href="./iMPACT-Start.html#lesson-10">Start 10</a>.</p>
+<p><strong>Following the soil cores?</strong> Begin with <a href="./iMPACT-Start.html#lesson-11">Start 11</a>. A fallout radionuclide (FRN) estimate reflects net redistribution over time. Compare water and tillage together at the same locations, then ask what the cores can tell you about the outlet.</p></div>
 <h2 id="lessons">Choose a notebook</h2>
 <nav class="toc" aria-label="Notebook list">
 <a href="#lesson-1"><span class="num">01</span>Optimised soil sampling</a>
@@ -55,6 +57,7 @@ nav: true
 <p>Explore signed observations, compare them with terrain at sampling sites and inspect residuals. Change the neighbourhood and compare spatial clustering with shuffled values.</p>
 <details><summary>Preview the diagram</summary><a href="./images/lessons/Observed_erosion_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/Observed_erosion_overview.png" alt="Compare the terrain at field locations, inspect the association and map the residuals"></a></details>
 <p>Use the point diagnostics to explain where observed redistribution and predicted sheet and rill erosion may differ.</p>
+<p class="experiment"><strong>Investigate an outlier.</strong> Load the signed maps from <a href="./iMPACT-Start.html#lesson-11">Start 11</a>. Compare net water erosion with water plus tillage at the same cores. Where does adding tillage improve the sign but increase the error?</p>
 <div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Test/4.Understanding_observed_soil_erosion.ipynb" aria-label="Run Test 4 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Test/4.Understanding_observed_soil_erosion.ipynb" aria-label="View Test 4 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
 </article>
 <article class="lesson" id="lesson-5">
@@ -63,6 +66,7 @@ nav: true
 <p>Inspect rainfall gaps, build an annual erosivity proxy and compare histories with different starting years for cover management. Check how the data coverage rule changes the years retained.</p>
 <details><summary>Preview the diagram</summary><a href="./images/lessons/Erosion_history_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/Erosion_history_overview.png" alt="Rainfall coverage, modelled annual soil loss and the cumulative effect of an earlier cover change"></a></details>
 <p>Export annual and cumulative scenarios. Compare assumptions with <a href="./iMPACT-Start.html#lesson-6">Start 6</a> before interpreting long-term changes.</p>
+<p class="experiment"><strong>Reconstruct a field history.</strong> Change the timing of cultivation and cover. Follow erosion and deposition at opposite ends of a slope. Compare a wet year with the average over the period represented by the cores.</p>
 <div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Test/5.Reconstructing_soil_erosion_history.ipynb" aria-label="Run Test 5 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Test/5.Reconstructing_soil_erosion_history.ipynb" aria-label="View Test 5 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
 </article>
 <article class="lesson" id="lesson-6">
@@ -71,15 +75,17 @@ nav: true
 <p>Introduce errors into a known series. Compare bias, MAE, RMSE, correlation and Nash–Sutcliffe efficiency. Move a field-visit threshold and count missed sites and unnecessary visits.</p>
 <details><summary>Preview the diagram</summary><a href="./images/lessons/Performance_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/Performance_overview.png" alt="Compare the timing of a peak, the one-to-one line and the effect of one large error"></a></details>
 <p>Use the performance table and maps to explain which errors matter most for the field team.</p>
+<p class="experiment"><strong>Make a fair comparison.</strong> Match the FRN estimates in <a href="#lesson-4">Test 4</a> and the historical reconstruction in <a href="#lesson-5">Test 5</a> on common sites. Check whether a better average score also means fewer missed erosion sites.</p>
 <div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Test/6.Model_performance_evaluation.ipynb" aria-label="Run Test 6 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Test/6.Model_performance_evaluation.ipynb" aria-label="View Test 6 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
 </article>
 <h2>Uncertainty and sensitivity</h2>
 <article class="lesson" id="lesson-7">
 <h3><span class="num">07</span>Monte Carlo simulations</h3>
-<p class="prompt">How likely is soil loss to exceed your threshold?</p>
-<p>Vary all five RUSLE inputs. Compare the probability for the orchard average with a map of local exceedance probabilities. Change the number of draws and inspect sampling error.</p>
+<p class="prompt">How often does simulated soil loss exceed your threshold?</p>
+<p>Vary all five RUSLE inputs. Compare the fraction of draws above a threshold for the orchard average and for individual cells. Change the number of draws and inspect sampling error.</p>
 <details><summary>Preview the diagram</summary><a href="./images/lessons/Monte_Carlo_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/Monte_Carlo_overview.png" alt="From uncertain RUSLE inputs to simulated soil losses and exceedance probabilities"></a></details>
 <p>Export simulations and a risk map. Use <a href="./iMPACT-Test.html#lesson-8">Test 8</a> to investigate which uncertain inputs drive the result.</p>
+<p class="experiment"><strong>Separate two sources of uncertainty.</strong> Apply shared Monte Carlo draws to eight RUSLE formulations, then add two tillage laws. Compare equation choice, parameter variation and their interaction. Can a core switch from erosion to deposition?</p>
 <div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Test/7.Monte_Carlo_simulations.ipynb" aria-label="Run Test 7 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Test/7.Monte_Carlo_simulations.ipynb" aria-label="View Test 7 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
 </article>
 <article class="lesson" id="lesson-8">
@@ -88,6 +94,7 @@ nav: true
 <p>Use the PAWN method in SAFE Toolbox for Python. Compare each input with a dummy variable, narrow the assumed range of C and check ranking stability across seeds and sample sizes.</p>
 <details><summary>Preview the diagram</summary><a href="./images/lessons/PAWN_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/PAWN_overview.png" alt="From conditional loss distributions to PAWN sensitivity rankings"></a></details>
 <p>Save the sensitivity estimates and identify a measurement priority that survives changes in assumptions.</p>
+<p class="experiment"><strong>Compare 16 formulations.</strong> Reuse the <a href="#lesson-7">paired draws</a>. Compare PAWN rankings for local net loss, threshold exceedance and outlet yield. Change one equation at a time. Does the same measurement still come first?</p>
 <div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Test/8.Global_sensitivity_analysis.ipynb" aria-label="Run Test 8 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Test/8.Global_sensitivity_analysis.ipynb" aria-label="View Test 8 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
 </article>
 <h2>Calibration and validation</h2>
@@ -97,6 +104,7 @@ nav: true
 <p>Fit C manually on western sites, minimise RMSE automatically and compare the two fits. Try simulated observations with a known answer before exploring field data. Test how P changes the fitted C.</p>
 <details><summary>Preview the diagram</summary><a href="./images/lessons/Calibration_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/Calibration_overview.png" alt="Calibration workflow using the Montefrío sampling locations and simulated targets"></a></details>
 <p>Save your fitted values and site split for <a href="./iMPACT-Test.html#lesson-10">Test 10</a>. Keep the eastern sites out of calibration.</p>
+<p class="experiment"><strong>Explore equifinality.</strong> Fit C, transport capacity and the tillage coefficient to western FRN estimates by hand and by grid search across 16 formulations. Keep several solutions with similar errors. Do they predict the same sediment yield?</p>
 <div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Test/9.Model_calibration.ipynb" aria-label="Run Test 9 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Test/9.Model_calibration.ipynb" aria-label="View Test 9 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
 </article>
 <article class="lesson" id="lesson-10">
@@ -105,6 +113,7 @@ nav: true
 <p>Reuse the fit from Test 9 or reproduce the practice experiment. Bootstrap western sites, check coverage and interval width in the east, then compare three spatial folds.</p>
 <details open><summary>Preview the diagram</summary><a href="./images/lessons/Validation_overview.png"><img class="preview" width="1800" height="652" loading="lazy" src="./images/lessons/Validation_overview.png" alt="From a western calibration to eastern predictions and a check of interval coverage"></a></details>
 <p>Export predictions and validation scores. If eastern errors influenced calibration, reserve new sites for an independent test.</p>
+<p class="experiment"><strong>Open the eastern FRN data.</strong> Evaluate the 16 frozen fits. Compare the best western fit with forecasts that weight acceptable parameter sets or formulations equally. Check interval width and coverage, then separate model disagreement from prediction error.</p>
 <div class="actions"><a class="run" href="https://mybinder.org/v2/gh/iMPACT-erosion/iMPACT-erosion/HEAD?urlpath=notebooks/iMPACT-Test/10.Model_validation_and_predictive_uncertainty.ipynb" aria-label="Run Test 10 on Binder">Run on Binder</a><a href="https://github.com/iMPACT-erosion/iMPACT-erosion/blob/main/iMPACT-Test/10.Model_validation_and_predictive_uncertainty.ipynb" aria-label="View Test 10 on GitHub">View on GitHub</a><a class="back" href="#lessons">Back to list ↑</a></div>
 </article>
 <p class="guide">Return to <a href="./iMPACT-Start.html#lesson-10">the orchard decision</a>. Would you choose the same locations after testing your assumptions? Continue with <a href="./iMPACT-Explore.html#lesson-1">a synthetic catchment</a> to isolate the effect of terrain.</p>

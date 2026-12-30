@@ -36,3 +36,8 @@
 .impact .partners img{height:auto}
 .impact pre{overflow:auto;white-space:pre}
 @media(max-width:620px){.impact .paths,.impact .toc{grid-template-columns:1fr}.impact .brand.section{width:72%}.impact .back{margin-left:0}.impact h2{font-size:1.45rem}.impact .actions{gap:.7rem}.impact .lesson h3{font-size:1.18rem}}
+
+.impact .paths h2{margin-top:0;font-size:1.26rem}
+.impact .paths section:nth-child(3){border-color:#52628e}
+.impact .experiment{padding:.75rem 1rem;border-left:3px solid var(--sea);background:var(--soft)}
+@media(min-width:621px){.impact .paths{grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}.impact .paths section{padding:1rem}}
